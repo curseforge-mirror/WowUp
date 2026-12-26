@@ -1,8 +1,8 @@
 # curseforge-mirror/WowUp
 
 WowUp with the CurseForge provider back, no ads and no tracking. It follows upstream WowUp releases. This is the `beta`
-branch: upstream's beta, 2.26.0-beta.1 (`develop`), merged with `mirror` and with agent control (below). `mirror` itself
-is based on upstream 2.25.5.
+branch: upstream's beta, 2.27.0-beta.1 (`develop`), merged with `mirror` and with agent control (below). `mirror` itself
+is based on upstream 2.26.0.
 
 ## What's different
 
@@ -34,6 +34,8 @@ git checkout beta && git merge upstream/develop && git merge mirror && git push 
 Conflicts, if any, land on the hook lines listed above. Keep both sides.
 
 ## Building locally
+
+Use the Node version in `.nvmrc` (26 since upstream 2.26.0); the release workflow reads it too.
 
 ```bash
 export BUNDLE_SIGNING_KEY="$(cat ~/.wowup-mirror/bundle-signing-key.pem)" BUNDLE_SIGNING_KEY_ID=mirror-2026-a
